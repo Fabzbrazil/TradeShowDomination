@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thank-you
 
-Sitemap: https://fabioimportsbrazil.netlify.app/sitemap.xml
+Sitemap: https://fabioimportsbrazil.com/sitemap.xml
